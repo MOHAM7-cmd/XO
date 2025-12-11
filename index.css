@@ -1,0 +1,35 @@
+.game{
+    width: 250px;
+    text-align: center;
+    font-family: system-ui;
+    color: #fff;
+    margin: auto;
+    font-weight: 500;
+}
+
+.title{
+    background-color: black;
+    padding: 5px 0;
+    margin: 5px 0;
+}
+.squareParent{
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+}
+span,.square{
+    color: #fa0;
+}
+
+.square{
+    width: 80px;
+    height: 80px;
+    background-color: black;
+    float: left;
+    margin: 2px;
+    font-size: 50px;
+}
+
+.square:hover{
+    transform: scale(1.02);
+    background-color: #0006;
+}
